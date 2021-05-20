@@ -52,3 +52,20 @@
 * `photoId` references `Photos` table
 * `albumId` references `Albums` table
 
+## Tags
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| name | string | not null |
+
+## Tag_Photo
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| photoId | integer | not null, foreign key |
+| tagId | integer | not null, foreign key |
+
+* `photoId` references `Photos` table
+* `tagId` references `Tags` table
