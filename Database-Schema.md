@@ -23,5 +23,13 @@
 |------------|----------|---------| 
 | id | integer | not null, primary key |
 | title | string | not null |
-| description | string | |
-|imgUrl | string | not null |
+| description | string | not null |
+| imgUrl | string | not null |
+| userId | integer | not null, foreign key |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+## Albums
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
