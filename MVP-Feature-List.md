@@ -10,3 +10,8 @@ Universer, inspired by [Flickr](https://www.flickr.com), is a web application wh
 * Users are redirected to the home page after registering.
 * Users are redirected to the home page after logging in.
 * Users are redirected to the log-in page after logging out.
+
+## Photos
+* Users can search photos by title
+* Users can search photos by author
+* Users can search photos by tag
