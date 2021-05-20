@@ -22,6 +22,6 @@
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| title | string | unique |
+| title | string | not null |
 | description | string | |
-|imgUrl | 
+|imgUrl | string | not null |
