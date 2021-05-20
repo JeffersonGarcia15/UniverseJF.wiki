@@ -1,1 +1,1 @@
-![Database](https://flic.kr/p/2kZyE1A)
+![Database Schema](https://live.staticflickr.com/65535/51190882858_aa62422825_k.jpg)
