@@ -29,6 +29,8 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
+* `userId` references `Users` table
+
 ## Albums
 
 | ColumnName | DataType | Details | 
@@ -38,3 +40,15 @@
 | description | string | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+
+## Photo_Albums
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| photoId | integer | not null, foreign key |
+| albumId | integer | not null, foreign key |
+
+* `photoId` references `Photos` table
+* `albumId` references `Albums` table
+
