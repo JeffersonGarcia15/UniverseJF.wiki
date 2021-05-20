@@ -91,3 +91,14 @@
 
 * `userId` references `Users` table
 * `photoId` references `Photos` table
+
+## Comments
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| body | string | not null |
+| userId | integer | not null, foreign key |
+| photoId | integer | not null, foreign key |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
