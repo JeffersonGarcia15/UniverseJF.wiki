@@ -6,7 +6,6 @@ Universer, inspired by [Flickr](https://www.flickr.com), is a web application wh
 
 * Being able to register, log in, log out.
 * Being able to log in as a demo user.
-* Users must be logged in in order to create albums, post photos, follow users and fave pictures.
 * Users are redirected to the home page after registering.
 * Users are redirected to the home page after logging in.
 * Users are redirected to the log-in page after logging out.
@@ -15,3 +14,19 @@ Universer, inspired by [Flickr](https://www.flickr.com), is a web application wh
 * Users can search photos by title
 * Users can search photos by author
 * Users can search photos by tag
+
+## Albums
+* Users can create albums
+* Users can edit their albums
+* Users can delete their albums
+* Users can add photos to their albums
+
+## Comments
+* Users can create comments
+* Users can edit their comments
+* Users can delete their comments
+
+## Users
+* Users can follow other users
+* Users can edit their profile
+* Users can fave pictures
