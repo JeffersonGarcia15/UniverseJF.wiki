@@ -1,6 +1,7 @@
 ![Database Schema](https://live.staticflickr.com/65535/51190674126_888c2b4b52_k.jpg)
 
 ## Users
+
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
@@ -14,7 +15,13 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
+* index on `email, unique: true`
+
 ## Photos
+
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
+| title | string | unique |
+| description | string | |
+|imgUrl | 
