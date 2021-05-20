@@ -69,3 +69,25 @@
 
 * `photoId` references `Photos` table
 * `tagId` references `Tags` table
+
+## Follows
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| followerId | integer | not null, foreign key |
+| followingId | integer | not null, foreign key |
+
+* `followerId` references `Users` table
+* `followingId` references `Users` table
+
+## Favorites
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| userId | integer | not null, foreign key |
+| photoId | integer | not null, foreign key |
+
+* `userId` references `Users` table
+* `photoId` references `Photos` table
