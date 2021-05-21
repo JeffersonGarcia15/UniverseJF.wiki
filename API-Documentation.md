@@ -43,3 +43,8 @@
   * `POST /api/photos/:id/tag`
   * `PUT /api/tag/:id`
   * `DELETE /api/tag.:id`
+
+## Favorites
+
+* A logged in user may follow or unfollow someone
+  *
