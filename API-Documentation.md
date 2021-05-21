@@ -29,3 +29,10 @@
   * `POST /api/users/:id/albums`
   * `PUT /api/albums/:id`
   * `DELETE /api/albums/:id`
+
+## Comments
+
+* A logged in user may add, edit, delete their comments only
+  * `POST /api/photos/:id/comment`
+  * `PUT /api/comment/:id`
+  * `DELETE /api/comment/:id`
