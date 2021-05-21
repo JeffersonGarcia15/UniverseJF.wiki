@@ -30,10 +30,38 @@
 
 ## View photos
 * As a logged in user I want to be able to:
-  * View photos when I'm In the home page
-  * View specific photos when I'm in the /api/photos/:id
-  * View photos that belong to a specific tag
+  * View photos when I'm on the home page
+  * View specific photos when I'm on the /api/photos/:id
+  * View photos that belong to a specific tag /api/photos/:tagId
   
 ## Update a photo's info
 * As a logged in user, I want to be able to:
-  * 
+  * edit a picture's title
+  * edit a picture's description
+
+## Deleting a photo
+* As a logged in user, I want to be able to:
+  * Delete a photo and everything associated with it by just clicking a button
+
+# Albums
+
+## Create Albums
+* As a logged in user, I want to be able to:
+  * post an album when I'm on the /api/albums route
+
+## View albums
+* As a logged in user, I want to be able to:
+  * View albums when I'm on the home page
+  * View a specific user's album when I'm on the /api/users/:id/albums
+ 
+## Update an album's info
+* As a logged in user, I want to be able to:
+  * edit an album's title
+  * edit an album's description
+
+## Deleting an album
+* As a logged in user, I want to be able to:
+  * Delete an album and everything associated with it by just clicking a button
+
+# Comments
+
