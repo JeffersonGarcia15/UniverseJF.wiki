@@ -21,6 +21,16 @@ This page displays photos shared from various users
 
 * `GET /explore`
 
-## /users
+## `/users`
 
 This page displays the user's profile
+
+* `GET /users/:id`
+* `GET /users/:id/photos`
+* `GET /users/:id/albums`
+* `PUT /users/edit/:id`
+* `POST /users/edit/:id`
+
+## `/photos`
+
+This page displays a specific photo
