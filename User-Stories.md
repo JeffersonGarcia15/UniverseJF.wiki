@@ -65,3 +65,48 @@
 
 # Comments
 
+## Create comments
+* As a logged in user, I want to be able to:
+  * post a comment when I'm on the /api/photos/:id/comment route
+
+## Update a comment's info
+* As a logged in user, I want to be able to:
+  * edit a comment's content
+
+## Deleting a comment
+* As a logged in user, I want to be able to:
+  * Delete a comment and everything associated with it by just clicking a button
+
+# Tags
+
+## Create tags
+* As a logged in user, I want to be able to:
+  * create a tag when I'm on the /api/photos/:id/tag route
+
+## Update a tag's info
+* As a logged in user, I want to be able to:
+  * edit a tag's name
+
+## Deleting a tag
+* As a logged in user, I want to be able to:
+  * Delete a tag and everything associated with it by just clicking a button
+
+# Followers
+
+## Create a follow
+* As a logged in user, I want to be able to:
+  * follow someone when I'm on the /api/users/:id/follow route
+
+## Deleting a follow
+* As a logged in user, I want to be able to:
+  * Delete a follow and everything associated with it by just clicking a button
+
+# Faves
+
+## Create a fave/like
+* As a logged in user, I want to be able to:
+  * fave/like someone's picture when I'm on the /api/photos/:id/fave route
+
+## Deleting a fave/like
+* As a logged in user, I want to be able to:
+  * Delete a fave/like and everything associated with it by just clicking a button
