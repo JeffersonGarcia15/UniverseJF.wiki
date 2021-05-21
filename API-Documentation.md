@@ -18,3 +18,14 @@
   * `POST /api/photos`
   * `PUT /api/photos/:id`
   * `DELETE /api/photos/:id`
+
+## Albums
+
+* A logged in user may view album(s) including someone else's album(s), add, edit title/description, delete photo/title/description on their account only.
+  * `GET /api/albums`
+  * `GET /api/users/:id/albums`
+  * `GET /api/albums/:id`
+  * `POST /api/albums`
+  * `POST /api/users/:id/albums`
+  * `PUT /api/albums/:id`
+  * `DELETE /api/albums/:id`
