@@ -26,7 +26,6 @@
   * `GET /api/albums`
   * `GET /api/users/:id/albums`
   * `GET /api/albums/:id`
-  * `POST /api/albums`
   * `POST /api/users/:id/albums`
   * `PUT /api/albums/:id`
   * `DELETE /api/albums/:id`
