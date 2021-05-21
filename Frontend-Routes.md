@@ -33,4 +33,18 @@ This page displays the user's profile
 
 ## `/photos`
 
-This page displays a specific photo
+This page displays the specified photo
+
+* `GET /photos/:id`
+* `POST /photos/:id`
+* `PUT /photos/:id`
+* `DELETE /photos:id`
+
+## `/albums`
+
+This page displays the specified album
+
+* `GET /albums/:id`
+* `POST /albums/:id`
+* `PUT /albums/:id`
+* `DELETE /albums:id`
