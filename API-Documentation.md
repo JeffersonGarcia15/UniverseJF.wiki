@@ -55,4 +55,4 @@
 
 * A logged in user may like fave/like a photo or remove the fave/like from a photo
   * `POST /api/photos/:id/fave`
-  * `DELETE /api/photos/:id/unfave`
+  * `DELETE /api/photos/:id/fave`
