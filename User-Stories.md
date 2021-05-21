@@ -8,3 +8,12 @@
 * I would like the website to inform me if something went wrong when trying to register, but keep the data populated so that I don't have to re-enter it.
 
 ## Log in
+* After registering I want to be able to log in to the website through the /auth page.
+* When the log in form is displayed I want to be able to:
+  * enter my email and password to log in
+  * use captcha to make me feel safe about bots not being in the website stealing information
+  * log in using my google account
+* When the log in form is displayed but my information fails to pass I want to be able to:
+  * be notified what went wrong
+  * have my data be populated
+
