@@ -37,8 +37,10 @@ This page displays the specified photo
 
 * `GET /photos/:id`
 * `POST /photos/:id`
+* `POST /photos/:photoId/fave`
 * `PUT /photos/:id`
 * `DELETE /photos:id`
+* `DELETE /photos/:photoId/fave`
 
 ## `/albums`
 
@@ -48,3 +50,15 @@ This page displays the specified album
 * `POST /albums/:id`
 * `PUT /albums/:id`
 * `DELETE /albums:id`
+
+## `/photos/tags`
+
+* `GET /photos/tags/:tagId`
+* `POST /photos/tags/:tagId`
+* `PUT /photos/tags/:tagId`
+* `DELETE /photos/tags/:tagId`
+
+## `/users/:id`
+
+* `POST /users/:id/follow`
+* `DELETE /users/:id/follow`
