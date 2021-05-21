@@ -47,8 +47,8 @@
 ## Followers
 
 * A logged in user may follow, or unfollow one user 
-  * `POST /api/user/:id/follow`
-  * `DELETE /api/user/:id/follow`
+  * `POST /api/users/:id/follow`
+  * `DELETE /api/users/:id/follow`
 
 ## Faves
 
