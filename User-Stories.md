@@ -1,5 +1,5 @@
-## Users
-#
+# Users
+
 ## Register
 * As a non-registered user, I want to be able to sign up for the website.
   * When I'm on the /auth page
@@ -17,3 +17,23 @@
   * be notified what went wrong
   * have my data be populated
 
+## Demo User
+* As an unregistered user, I would like a way to have a demo user grant me the same privileges that a registered user would have.
+* I would like to see a demo button next to the register and login buttons.
+* As a demo user I would like to have the same privileges that a registered user has so that I can test the site and decide on wether I would want to create my own account.
+
+# Photos
+
+## Upload Photos
+* As a logged in user, I want to be able to:
+  * post photos when I'm on the /api/photos route.
+
+## View photos
+* As a logged in user I want to be able to:
+  * View photos when I'm In the home page
+  * View specific photos when I'm in the /api/photos/:id
+  * View photos that belong to a specific tag
+  
+## Update a photo's info
+* As a logged in user, I want to be able to:
+  * 
