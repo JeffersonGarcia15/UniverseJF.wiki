@@ -36,3 +36,10 @@
   * `POST /api/photos/:id/comment`
   * `PUT /api/comment/:id`
   * `DELETE /api/comment/:id`
+
+## Tags
+
+* A logged in user may add, edit, delete their tags added to their photos
+  * `POST /api/photos/:id/tag`
+  * `PUT /api/tag/:id`
+  * `DELETE /api/tag.:id`
